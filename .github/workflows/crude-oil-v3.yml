@@ -34,4 +34,4 @@ jobs:
           EIA_API_KEY: ${{ secrets.EIA_API_KEY }}
           MODE: ${{ github.event.inputs.mode }}
           SCHEDULE: ${{ github.event.schedule }}
-        run: python crude_bot_v31.py
+        run: python crude_bot_v5.py
